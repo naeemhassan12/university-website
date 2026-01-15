@@ -37,7 +37,7 @@
             <!-- Center 2 -->
             <div class="col-lg-4 col-md-6">
                 <div class="card border-0 shadow-sm h-100 rounded-4 overflow-hidden hover-lift">
-                    <img src="https://images.unsplash.com/photo-1532187863486-abf9c3a3b23a?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Bio Center">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Bio Center">
                     <div class="card-body p-4">
                         <h5 class="fw-bold text-primary-custom">Biomedical Engineering Lab</h5>
                         <p class="small text-muted">Advancing prosthetic design, regenerative medicine, and molecular diagnostics.</p>
@@ -121,7 +121,7 @@
                         </div>
                     </div>
                     <div class="col-12">
-                        <img src="https://images.unsplash.com/photo-1551288049-bbda48652ad8?auto=format&fit=crop&w=1000&q=80" class="img-fluid rounded-4 shadow" alt="Project Visualization">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" class="img-fluid rounded-4 shadow" alt="Project Visualization">
                     </div>
                 </div>
             </div>
@@ -229,7 +229,7 @@
                         <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" height="30" class="img-fluid opacity-50 grayscale" alt="IBM">
                     </div>
                     <div class="col-sm-4 col-6">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Intel_logo_%282020%29.svg" height="30" class="img-fluid opacity-50 grayscale" alt="Intel">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Intel_logo_%282023%29.svg" height="30" class="img-fluid opacity-50 grayscale" alt="Intel">
                     </div>
                 </div>
                 <div class="bg-light p-4 rounded-4 border-start border-4 border-primary">

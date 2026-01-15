@@ -101,7 +101,7 @@
                 <h6 class="text-secondary-custom text-uppercase fw-bold mb-2">Chancellor's Message</h6>
                 <h2 class="mb-4 fw-bold">Leading with Purpose</h2>
                 <p class="lead text-muted italic">"At Meridian, we don't just teach modules; we shape characters. Our goal is to ensure that every student who walks through our gates leaves as a compassionate leader ready to tackle the complexities of the 21st century."</p>
-                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Signature_of_Robert_Stirling.png" height="50" class="opacity-50 grayscale mt-3" alt="Signature" onerror="this.style.display='none'">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Jon_Foreman_Signature.png" height="50" class="opacity-50 grayscale mt-3" alt="Signature" onerror="this.style.display='none'">
             </div>
         </div>
 
@@ -198,9 +198,6 @@
 </section>
 
 <style>
-.bg-primary-custom { background: #1f3e66 !important; }
-.text-primary-custom { color: #1f3e66 !important; }
-.ls-2 { letter-spacing: 2px; }
 .grayscale { filter: grayscale(100%); }
 .italic { font-style: italic; }
 .timeline-content { position: relative; }

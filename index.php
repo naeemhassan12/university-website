@@ -36,12 +36,52 @@ switch($page){
         include "user/pages/departments.php";
         break;
 
+    case 'academics':
+        include "user/pages/academics.php";
+        break;
+
+    case 'career-alumni':
+        include "user/pages/career_alumni.php";
+        break;
+
     case 'faculty':
         include "user/pages/faculty.php";
         break;
 
+    case 'faculty-directory':
+        include "user/pages/faculty_directory.php";
+        break;
+
+    case 'faculty-profiles':
+        include "user/pages/faculty_profiles.php";
+        break;
+
+    case 'research-publications':
+        include "user/pages/research_publications.php";
+        break;
+
+    case 'visiting-adjunct-faculty':
+        include "user/pages/visiting_adjunct_faculty.php";
+        break;
+
     case 'students':
         include "user/pages/students.php";
+        break;
+
+    case 'campus-life':
+        include "user/pages/campus_life.php";
+        break;
+
+    case 'societies-clubs':
+        include "user/pages/societies_clubs.php";
+        break;
+
+    case 'sports-recreation':
+        include "user/pages/sports_recreation.php";
+        break;
+
+    case 'hostel-accommodation':
+        include "user/pages/hostel_accommodation.php";
         break;
 
     case 'staff':
@@ -52,12 +92,40 @@ switch($page){
         include "user/pages/research.php";
         break;
 
+    case 'research-centers-labs':
+        include "user/pages/research_centers_labs.php";
+        break;
+
+    case 'research-projects-grants':
+        include "user/pages/research_projects_grants.php";
+        break;
+
+    case 'publications-conferences':
+        include "user/pages/publications_conferences.php";
+        break;
+
+    case 'innovation-patents-industry':
+        include "user/pages/innovation_patents_industry.php";
+        break;
+
     case 'labs':
         include "user/pages/labs.php";
         break;
 
     case 'finance':
         include "user/pages/finance.php";
+        break;
+
+    case 'fee-structure':
+        include "user/pages/fee_structure.php";
+        break;
+
+    case 'scholarships-aid':
+        include "user/pages/scholarships_aid.php";
+        break;
+
+    case 'payment-methods':
+        include "user/pages/payment_methods.php";
         break;
 
     case 'contact':
